@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#101512">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Mon Coach 85">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-192.png">
+<title>Mon Coach 85</title>
+<style>
+:root{color-scheme:dark;--bg:#0b100d;--panel:#141d17;--panel2:#1b2820;--line:#29372d;--green:#73e39a;--green2:#28b765;--muted:#a3b2a7;--white:#f4faf5;--red:#ff8b82}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 85% -5%,#1d3b29 0,transparent 34%),var(--bg);color:var(--white);font:16px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;padding-bottom:calc(84px + env(safe-area-inset-bottom))}
+header{padding:22px 18px 14px;max-width:760px;margin:auto}h1{font-size:27px;margin:0;font-weight:850;letter-spacing:-.7px}h1 span{color:var(--green)}.sub{color:var(--muted);font-size:13px;margin-top:4px}.wrap{max-width:760px;margin:auto;padding:0 14px}.hero{background:linear-gradient(135deg,#193a27,#13231a 65%);border:1px solid #2e583d;border-radius:22px;padding:18px;margin:8px 0 14px;position:relative;overflow:hidden}.hero:after{content:"85";position:absolute;right:5px;bottom:-28px;font-size:120px;font-weight:900;color:#ffffff0b}.eyebrow{font-size:11px;letter-spacing:1.5px;color:#b9e8c7;text-transform:uppercase;font-weight:800}.hero h2{font-size:22px;margin:5px 0}.hero p{margin:0;color:#c5d9ca;font-size:13px;max-width:80%}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:12px 0}.stat,.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:13px}.stat b{display:block;font-size:22px}.stat small,.muted{color:var(--muted);font-size:12px}.section-title{font-size:18px;margin:21px 2px 10px;font-weight:800}.progress{height:8px;background:#29362d;border-radius:20px;overflow:hidden;margin-top:8px}.progress i{display:block;height:100%;background:linear-gradient(90deg,var(--green2),var(--green));border-radius:20px;width:0}.tabs{position:fixed;bottom:0;left:0;right:0;z-index:5;display:flex;justify-content:space-around;background:#101712ed;backdrop-filter:blur(16px);border-top:1px solid var(--line);padding:9px 6px calc(9px + env(safe-area-inset-bottom))}.tabs button{border:0;background:none;color:var(--muted);font-size:11px;display:grid;gap:4px;justify-items:center;min-width:60px}.tabs button.active{color:var(--green)}.tabs span{font-size:20px}.page{display:none}.page.active{display:block}.btn{border:0;border-radius:12px;padding:12px 15px;background:var(--green);color:#082010;font-weight:800;font-size:14px}.btn.secondary{background:var(--panel2);border:1px solid var(--line);color:var(--white)}.btn.full{width:100%}.row{display:flex;align-items:center;justify-content:space-between;gap:10px}.daygrid{display:grid;grid-template-columns:repeat(7,1fr);gap:5px}.day{background:var(--panel);border:1px solid var(--line);padding:9px 2px;border-radius:11px;color:var(--muted);font-size:11px;text-align:center}.day.sel{border-color:var(--green);color:var(--green);background:#193323}.day.done:after{content:"✓";display:block;color:var(--green);font-weight:900}.exercise{display:flex;gap:12px;align-items:center;padding:11px 0;border-bottom:1px solid var(--line)}.exercise:last-child{border:0}.exercise-body{flex:1;min-width:0}.exercise-actions{display:flex;gap:7px;flex-wrap:wrap;margin-top:8px}.exercise-actions button{font-size:11px;padding:8px 10px}.exercise-help{margin:8px 0 2px;padding:10px;background:#0d160f;border:1px solid var(--line);border-radius:10px;color:#c5d9ca;font-size:12px}.exercise-help b{color:var(--green)}.art{width:76px;height:76px;border-radius:14px;background:#203428;display:grid;place-items:center;flex-shrink:0}.art svg{width:66px;height:66px}.exercise h3{margin:0;font-size:14px}.exercise p{margin:3px 0;color:var(--muted);font-size:12px}.check{accent-color:var(--green);width:20px;height:20px}.field{display:grid;gap:5px;margin:10px 0}.field label{font-size:12px;color:var(--muted)}input,select,textarea{width:100%;background:#0d140f;border:1px solid var(--line);border-radius:11px;padding:12px;color:var(--white);font:inherit}input:focus{outline:1px solid var(--green)}.timer{font-size:48px;font-weight:850;text-align:center;font-variant-numeric:tabular-nums;margin:12px}.timer-controls{display:flex;justify-content:center;gap:8px}.chart{height:150px;display:flex;align-items:end;gap:8px;padding:12px 2px 0}.barwrap{flex:1;display:grid;gap:5px;justify-items:center;min-width:0}.bar{width:100%;max-width:35px;background:linear-gradient(var(--green),#23884d);border-radius:7px 7px 2px 2px;min-height:3px}.barwrap small{font-size:10px;color:var(--muted)}.photo-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:12px}.photo-card{background:#0d140f;border:1px solid var(--line);border-radius:13px;padding:8px;min-width:0}.photo-card img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:9px;display:block}.photo-card small{display:block;color:var(--muted);margin:7px 0;overflow-wrap:anywhere}.photo-card button{width:100%;font-size:11px;padding:8px}.empty{color:var(--muted);font-size:13px;padding:18px 0}.notice{font-size:12px;color:var(--muted);background:#18231b;border-radius:12px;padding:11px;margin-top:12px}.pill{font-size:11px;color:var(--green);background:#1b3826;padding:5px 8px;border-radius:20px}.two{display:grid;grid-template-columns:1fr 1fr;gap:9px}@media(min-width:600px){.hero{padding:24px}.stats{gap:12px}.stat{padding:17px}}
+</style>
+</head>
+<body>
+<header><div class="row"><div><h1>MON COACH <span>85</span></h1><div class="sub">Ton accompagnement, un jour à la fois.</div></div><div class="pill">12 SEMAINES</div></div></header>
+<main class="wrap">
+<section id="home" class="page active">
+ <div class="hero"><div class="eyebrow">Ton cap</div><h2>Chaque mouvement compte.</h2><p>Reprise progressive · 20 minutes par jour · sans pression.</p></div>
+ <div class="stats"><div class="stat"><b id="homeWeight">92 kg</b><small>Poids actuel</small></div><div class="stat"><b>85 kg</b><small>Objectif</small></div><div class="stat"><b id="doneCount">0</b><small>Séances cochées</small></div></div>
+ <div class="card"><div class="row"><b>Progression vers 85 kg</b><small id="kgLeft" class="muted">7 kg à perdre</small></div><div class="progress"><i id="weightProgress"></i></div><div class="muted" style="margin-top:7px">La tendance compte plus qu'une pesée isolée.</div></div>
+ <div class="section-title">Ta séance du jour</div><div class="card" id="todayCard"></div>
+ <div class="section-title">Ton rythme cette semaine</div><div class="daygrid" id="homeDays"></div>
+ <div class="notice">Commence doucement. Tu dois pouvoir parler pendant la marche. Arrête-toi en cas de douleur thoracique, malaise ou essoufflement inhabituel.</div>
+</section>
+<section id="plan" class="page">
+ <div class="row"><div><div class="section-title" style="margin-top:8px">Planning 12 semaines</div><div class="muted">Progression douce et régulière</div></div><select id="weekSelect" style="width:auto"></select></div>
+ <div class="card" style="margin-top:12px"><div class="row"><b id="weekTitle">Semaine 1</b><span class="pill" id="weekFocus">Reprise</span></div><p class="muted" id="weekDesc"></p></div>
+ <div class="section-title">Choisis un jour</div><div class="daygrid" id="planDays"></div>
+ <div class="section-title" id="sessionTitle">Lundi · Marche</div><div class="card" id="session"></div>
+</section>
+<section id="timerPage" class="page">
+ <div class="section-title" style="margin-top:8px">Chronomètre</div><div class="card">
+ <div class="muted" style="text-align:center">Minuteur de séance</div><div class="timer" id="timer">20:00</div>
+ <div class="two"><div class="field"><label>Durée (minutes)</label><input id="timerMinutes" type="number" min="1" max="180" value="20"></div><div class="field"><label>Temps restant</label><input id="timerLabel" value="Prêt à démarrer" readonly></div></div>
+ <div class="timer-controls"><button class="btn" id="startTimer">Démarrer</button><button class="btn secondary" id="pauseTimer">Pause</button><button class="btn secondary" id="resetTimer">Réinitialiser</button></div>
+ </div><div class="notice">Astuce : utilise le minuteur pour tes 20 minutes de marche ou pour chronométrer les pauses entre les exercices.</div>
+</section>
+<section id="tracking" class="page">
+ <div class="section-title" style="margin-top:8px">Suivi de tes progrès</div><div class="card">
+ <div class="two"><div class="field"><label>Poids (kg)</label><input id="weightInput" type="number" min="30" max="300" step=".1" placeholder="92"></div><div class="field"><label>Tour de ventre (cm)</label><input id="waistInput" type="number" min="40" max="200" step=".5" placeholder="Facultatif"></div></div>
+ <div class="field"><label>Date de mesure</label><input id="measureDate" type="date"></div><button class="btn full" id="saveMeasure">Enregistrer ma mesure</button></div>
+ <div class="section-title">Historique du poids</div><div class="card"><div id="chart" class="chart"></div><div id="history" class="muted"></div></div>
+ <div class="section-title">Mes mesures</div><div class="card" id="measureList"><div class="empty">Pas encore de mesure enregistrée.</div></div>
+ <div class="section-title">Photos de mon évolution</div><div class="card">
+ <p class="muted">Prends une photo de face ou de profil pour comparer tes progrès au fil des semaines. Essaie de garder la même lumière, la même distance et la même posture.</p>
+ <div class="field"><label>Date de la photo</label><input id="photoDate" type="date"></div>
+ <div class="field"><label>Petit commentaire (facultatif)</label><input id="photoNote" maxlength="80" placeholder="Ex. Début du programme"></div>
+ <input id="photoInput" type="file" accept="image/*" capture="environment" style="display:none">
+ <button class="btn full" id="takePhoto">📷 Prendre une photo</button>
+ <button class="btn secondary full" id="choosePhoto" style="margin-top:8px">Choisir une photo existante</button>
+ <div class="notice">Tes photos sont conservées sur cet appareil, dans le stockage privé de ton navigateur. Elles ne sont pas envoyées en ligne. Évite les photos contenant des informations personnelles en arrière-plan.</div>
+ <div id="photoGallery" class="photo-grid"></div><div id="photoEmpty" class="empty">Aucune photo enregistrée pour le moment.</div>
+ </div>
+</section>
+<section id="settings" class="page">
+ <div class="section-title" style="margin-top:8px">Réglages</div><div class="card">
+ <div class="field"><label>Poids de départ (kg)</label><input id="startWeight" type="number" value="92" step=".1"></div>
+ <div class="field"><label>Objectif (kg)</label><input id="goalWeight" type="number" value="85" step=".1"></div>
+ <button class="btn full" id="saveSettings">Enregistrer mes objectifs</button>
+ </div>
+ <div class="section-title">Données personnelles</div><div class="card"><p class="muted">Tes données restent enregistrées localement dans ce navigateur sur cet appareil. Elles ne sont pas envoyées à un serveur.</p><button class="btn secondary full" id="exportData">Exporter mes données</button><button class="btn secondary full" id="clearData" style="margin-top:8px">Effacer toutes mes données</button></div>
+ <div class="notice">Cette application accompagne une reprise progressive et ne remplace pas un avis médical. Si tu as été inactif pendant deux ans, demande conseil à ton médecin avant d'augmenter l'intensité, notamment si ton essoufflement est important ou inhabituel.</div>
+</section>
+</main>
+<nav class="tabs">
+<button class="active" data-page="home"><span>⌂</span>Accueil</button><button data-page="plan"><span>▦</span>Planning</button><button data-page="timerPage"><span>◷</span>Minuteur</button><button data-page="tracking"><span>↗</span>Suivi</button><button data-page="settings"><span>⚙</span>Réglages</button>
+</nav>
+<script>
+const $=id=>document.getElementById(id);
+const days=[
+ {name:"Lundi",type:"Cardio doux",tasks:[["Échauffement","3 min de marche lente","warm"],["Marche active","12 min à une allure où tu peux parler","walk"],["Retour au calme","5 min de marche lente","walk"]]},
+ {name:"Mardi",type:"Renforcement",tasks:[["Squat sur chaise","2 séries de 8 répétitions","squat"],["Pompes au mur","2 séries de 8 répétitions","push"],["Pont fessier","2 séries de 10 répétitions","bridge"],["Levers de genoux","2 séries de 10 répétitions","knee"]]},
+ {name:"Mercredi",type:"Endurance",tasks:[["Échauffement","3 min de marche lente","warm"],["Marche confortable","14 min, sans forcer le souffle","walk"],["Récupération","3 min de marche lente","walk"]]},
+ {name:"Jeudi",type:"Haut du corps",tasks:[["Pompes au mur","2 séries de 8 répétitions","push"],["Cercles de bras","2 séries de 10 répétitions","arms"],["Levers de genoux","2 séries de 10 répétitions","knee"],["Gainage au mur","2 × 15 secondes","plank"]]},
+ {name:"Vendredi",type:"Cardio doux",tasks:[["Échauffement","3 min de marche lente","warm"],["Marche","14 min à ton rythme","walk"],["Retour au calme","3 min de marche lente","walk"]]},
+ {name:"Samedi",type:"Mobilité",tasks:[["Épaules","Mouvements doux pendant 5 min","arms"],["Hanches","Mobilité douce pendant 5 min","knee"],["Jambes","Étirements doux pendant 5 min","stretch"],["Respiration","Respire lentement pendant 5 min","breath"]]},
+ {name:"Dimanche",type:"Repos",tasks:[["Récupération","Repos ou petite promenade facultative","stretch"]]}
+];
+const exerciseHelp={
+"Échauffement":{how:"Marche doucement sur place ou dans la pièce. Balance naturellement les bras et augmente très progressivement le rythme.",watch:"Garde une allure facile : tu dois pouvoir parler sans être essoufflé.",video:"échauffement marche douce débutant"},
+"Marche active":{how:"Marche à petits pas réguliers, pose le talon puis déroule le pied. Laisse les bras accompagner le mouvement.",watch:"Ne cherche pas la vitesse. Ralentis si tu ne peux plus parler confortablement.",video:"marche active technique débutant"},
+"Marche confortable":{how:"Marche à une allure régulière et confortable, sur terrain plat si possible.",watch:"Respiration contrôlée, épaules relâchées. Tu dois pouvoir parler.",video:"marche exercice débutant technique"},
+"Marche":{how:"Marche à ton rythme, sans accélération brusque. Garde le regard devant toi.",watch:"Ralentis ou fais une pause si le souffle devient inhabituel.",video:"marche exercice débutant technique"},
+"Retour au calme":{how:"Ralentis progressivement jusqu'à retrouver une respiration calme.",watch:"Ne t'arrête pas brutalement après un effort.",video:"retour au calme marche lente"},
+"Récupération":{how:"Prends un jour de repos. Une petite promenade très tranquille est facultative.",watch:"Le repos fait partie du programme.",video:"marche douce récupération débutant"},
+"Squat sur chaise":{how:"Place une chaise stable derrière toi, pieds écartés à la largeur du bassin. Pousse les fesses vers l'arrière, effleure l'assise puis relève-toi en poussant dans les pieds.",watch:"Garde les genoux dans l'axe des pieds et le dos naturel. Utilise les mains en appui si nécessaire.",video:"squat sur chaise débutant démonstration français"},
+"Pompes au mur":{how:"Place les mains contre un mur à hauteur de poitrine. Recule légèrement les pieds, plie les coudes pour rapprocher le buste du mur, puis repousse doucement.",watch:"Corps aligné, ventre légèrement engagé, coudes orientés vers le bas et l'arrière.",video:"pompes contre le mur démonstration français"},
+"Pont fessier":{how:"Allonge-toi sur le dos, genoux pliés et pieds au sol. Serre doucement les fessiers et soulève le bassin, puis redescends lentement.",watch:"Ne cambre pas le bas du dos et garde les pieds bien posés.",video:"pont fessier au sol démonstration français"},
+"Levers de genoux":{how:"Debout près d'un support stable, monte un genou puis repose le pied. Alterne les jambes à un rythme tranquille.",watch:"Reste droit, ne balance pas le tronc et tiens-toi si l'équilibre est incertain.",video:"montée de genoux sur place débutant démonstration français"},
+"Cercles de bras":{how:"Debout, bras relâchés sur les côtés ou légèrement écartés. Fais de petits cercles contrôlés vers l'avant puis vers l'arrière.",watch:"Garde les épaules basses. Réduis l'amplitude si ça tire ou pince.",video:"cercles de bras mobilité épaules démonstration"},
+"Gainage au mur":{how:"Place les avant-bras ou les mains contre un mur, recule les pieds et aligne tête, dos et bassin. Contracte légèrement le ventre et maintiens.",watch:"Respire normalement, ne bloque jamais la respiration. Rapproche les pieds du mur pour faciliter.",video:"gainage debout au mur débutant démonstration"},
+"Épaules":{how:"Fais des rotations lentes des épaules vers l'arrière puis vers l'avant, sans forcer.",watch:"Mouvement souple et sans douleur.",video:"mobilité épaules rotations douces démonstration"},
+"Hanches":{how:"En te tenant à une chaise, fais de petits mouvements contrôlés de la hanche : lève doucement le genou puis repose le pied. Change de côté.",watch:"Garde le bassin stable et ne force pas l'amplitude.",video:"mobilité des hanches debout débutant démonstration"},
+"Jambes":{how:"Avec une main sur une chaise, recule un pied et garde le talon au sol pour étirer doucement le mollet. Change de jambe.",watch:"Pas de rebond et pas de douleur. Tiens 15 à 20 secondes de chaque côté.",video:"étirement doux jambes mollets debout démonstration français"},
+"Respiration":{how:"Assieds-toi ou reste debout confortablement. Inspire doucement par le nez, puis expire lentement sans forcer.",watch:"Ne cherche pas à prendre de grandes inspirations et ne bloque pas ton souffle.",video:"respiration lente diaphragmatique exercice guidé français"},
+"Mobilité douce":{how:"Bouge lentement les articulations dans une amplitude confortable, sans à-coups.",watch:"Arrête le mouvement s'il déclenche une douleur.",video:"mobilité articulaire douce débutant français"}
+};
+function helpFor(name,kind){if(exerciseHelp[name])return exerciseHelp[name];const map={walk:"Marche",warm:"Échauffement",squat:"Squat sur chaise",push:"Pompes au mur",bridge:"Pont fessier",knee:"Levers de genoux",arms:"Cercles de bras",plank:"Gainage au mur",stretch:"Jambes",breath:"Respiration"};return exerciseHelp[map[kind]||"Mobilité douce"];}
+function videoSearchUrl(q){return "https://www.youtube.com/results?search_query="+encodeURIComponent(q);}
+const progress=[
+ ["Reprise","Découvrir les mouvements, rester facile."],["Régularité","Garder 20 minutes et améliorer la fluidité."],["Confiance","Marcher un peu plus régulièrement, sans accélérer fortement."],["Consolidation","Stabiliser les habitudes et la technique."],["Endurance","Si tout va bien, ajouter 2 à 3 minutes de marche."],["Renforcement","Rester propre dans les mouvements, sans aller à l'échec."],["Progression","Augmenter légèrement les répétitions si elles sont faciles."],["Régularité","Maintenir le rythme et respecter la récupération."],["Souffle","Allonger doucement la marche selon les sensations."],["Stabilité","Conserver les exercices maîtrisés."],["Autonomie","Choisir une allure confortable et régulière."],["Bilan","Comparer les mesures et préparer la suite."]];
+let data=JSON.parse(localStorage.getItem("mc85")||"{}");
+data={startWeight:92,goalWeight:85,measures:[],done:{},...data};
+let selectedDay=0, selectedWeek=1, remaining=1200, interval=null;
+const save=()=>localStorage.setItem("mc85",JSON.stringify(data));
+// Les photos sont stockées séparément dans IndexedDB pour éviter de saturer localStorage.
+let photoDbPromise;
+function photoDb(){if(photoDbPromise)return photoDbPromise;photoDbPromise=new Promise((resolve,reject)=>{let req=indexedDB.open("mc85-photos",1);req.onupgradeneeded=()=>{let db=req.result;if(!db.objectStoreNames.contains("photos"))db.createObjectStore("photos",{keyPath:"id",autoIncrement:true})};req.onsuccess=()=>resolve(req.result);req.onerror=()=>reject(req.error)});return photoDbPromise}
+async function savePhoto(blob,date,note){let db=await photoDb();return new Promise((resolve,reject)=>{let tx=db.transaction("photos","readwrite"),req=tx.objectStore("photos").add({blob,date,note,created:Date.now()});req.onsuccess=()=>resolve(req.result);req.onerror=()=>reject(req.error)})}
+async function getPhotos(){let db=await photoDb();return new Promise((resolve,reject)=>{let req=db.transaction("photos","readonly").objectStore("photos").getAll();req.onsuccess=()=>resolve(req.result.sort((a,b)=>b.date.localeCompare(a.date)||b.created-a.created));req.onerror=()=>reject(req.error)})}
+async function deletePhoto(id){let db=await photoDb();return new Promise((resolve,reject)=>{let tx=db.transaction("photos","readwrite");tx.objectStore("photos").delete(id);tx.oncomplete=resolve;tx.onerror=()=>reject(tx.error)})}
+async function renderPhotos(){let gallery=$("photoGallery"),empty=$("photoEmpty");if(!gallery)return;try{let photos=await getPhotos();gallery.innerHTML="";photos.forEach(photo=>{let url=URL.createObjectURL(photo.blob),card=document.createElement("div");card.className="photo-card";let img=document.createElement("img");img.src=url;img.alt="Photo de progression du "+photo.date;let date=document.createElement("small");date.textContent=photo.date+(photo.note?" · "+photo.note:"");let del=document.createElement("button");del.className="btn secondary";del.textContent="Supprimer";del.onclick=async()=>{if(confirm("Supprimer cette photo ?")){await deletePhoto(photo.id);renderPhotos()}};card.append(img,date,del);gallery.append(card)});empty.hidden=photos.length>0}catch(e){empty.textContent="Impossible de charger les photos sur cet appareil."}}
+const todayIndex=()=>{let n=new Date().getDay();return n===0?6:n-1};
+const icon=(kind)=>{let shapes={
+walk:'<circle cx="39" cy="15" r="6"/><path d="M37 24l-7 16 11 8 8 14M31 40l-13 9-7 15M38 27l14 7 8-7M41 48l-8 15"/>',
+squat:'<circle cx="39" cy="12" r="6"/><path d="M37 20l-5 18 14 8 4 17M32 38l-14 3-5 19M33 24l-14 8-7-2M46 46l12 10"/>',
+push:'<circle cx="24" cy="22" r="5"/><path d="M29 26l17 8 10 0M36 30l-6 15M56 34v30M12 64h52"/>',
+bridge:'<circle cx="17" cy="47" r="5"/><path d="M22 46l17-14 14 2 9 18M22 46l-9 16M52 34l8 28M10 63h54"/>',
+knee:'<circle cx="38" cy="12" r="6"/><path d="M37 20l-2 20 12 9 4 14M35 40l-13 9-8 14M37 25l14 5 9-6M47 49l-8 11"/>',
+arms:'<circle cx="38" cy="13" r="6"/><path d="M38 20v35M38 28L15 17M38 28l23-11M38 55l-11 12M38 55l11 12"/>',
+plank:'<circle cx="17" cy="29" r="5"/><path d="M22 31l24 7 14 0M46 38l8 24M23 32l-7 28M9 63h56"/>',
+stretch:'<circle cx="39" cy="13" r="6"/><path d="M39 20v24M39 27L17 17M39 27l20-13M39 44L23 64M39 44l17 20"/>',
+breath:'<path d="M12 38h12l7-15 11 30 8-15h14"/><path d="M18 15c-8 5-8 12-4 17M55 15c8 5 8 12 4 17"/>',
+warm:'<circle cx="38" cy="14" r="6"/><path d="M38 21v19M38 27l-14 10M38 27l14 10M38 40l-12 22M38 40l13 22"/>'
+};return `<svg viewBox="0 0 76 76" fill="none" stroke="#83e7a3" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">${shapes[kind]||shapes.walk}</svg>`};
+function tasksFor(day,week){let tasks=days[day].tasks.map(t=>[...t]);if(week>=5&&[0,2,4].includes(day)){tasks[1][1]=`${14+Math.min(week-5,6)} min à une allure confortable`;tasks[0][1]="3 min de marche lente";tasks[2][1]="3 min de retour au calme"}if(week>=7&&[1,3].includes(day)){tasks=tasks.map(t=>{if(t[1].startsWith("2 séries"))t[1]="2 séries de 10 répétitions";return t})}return tasks}
+function renderSession(){let d=days[selectedDay],tasks=tasksFor(selectedDay,selectedWeek);$("sessionTitle").textContent=d.name+" · "+d.type;$("session").innerHTML=tasks.map((t,i)=>{let h=helpFor(t[0],t[2]),key=selectedWeek+"-"+selectedDay+"-"+i;return `<div class="exercise"><div class="art">${icon(t[2])}</div><div class="exercise-body"><h3>${t[0]}</h3><p>${t[1]}</p><div class="exercise-actions"><button class="btn secondary" type="button" data-help="${i}">Comment faire ?</button><button class="btn" type="button" data-video="${i}">▶ Voir la vidéo</button></div><div class="exercise-help" id="help-${i}" hidden><b>Explication :</b> ${h.how}<br><b>À surveiller :</b> ${h.watch}</div></div><input class="check" type="checkbox" ${data.done[key]?"checked":""} data-task="${key}" aria-label="Exercice terminé"></div>`}).join("")+`<div style="padding-top:12px"><button class="btn secondary full" id="markDay">Marquer la séance comme terminée</button></div>`;
+document.querySelectorAll("[data-help]").forEach(el=>el.onclick=()=>{let panel=$("help-"+el.dataset.help);panel.hidden=!panel.hidden;el.textContent=panel.hidden?"Comment faire ?":"Masquer l'explication"});
+document.querySelectorAll("[data-video]").forEach(el=>el.onclick=()=>{let t=tasks[+el.dataset.video],h=helpFor(t[0],t[2]);window.open(videoSearchUrl(h.video),"_blank","noopener")});
+document.querySelectorAll("[data-task]").forEach(el=>el.onchange=()=>{data.done[el.dataset.task]=el.checked;save();renderAll()});$("markDay").onclick=()=>{tasks.forEach((t,i)=>data.done[selectedWeek+"-"+selectedDay+"-"+i]=true);save();renderAll()}}
+function renderDays(){let html=days.map((d,i)=>{let n=tasksFor(i,selectedWeek).length,done=tasksFor(i,selectedWeek).every((t,j)=>data.done[selectedWeek+"-"+i+"-"+j]);return `<button class="day ${i===selectedDay?"sel":""} ${done?"done":""}" data-day="${i}">${d.name.slice(0,3)}</button>`}).join("");$("planDays").innerHTML=html;document.querySelectorAll("#planDays [data-day]").forEach(b=>b.onclick=()=>{selectedDay=+b.dataset.day;renderAll()});$("homeDays").innerHTML=days.map((d,i)=>`<div class="day ${tasksFor(i,selectedWeek).every((t,j)=>data.done[selectedWeek+"-"+i+"-"+j])?"done":""}">${d.name.slice(0,3)}</div>`).join("")}
+function renderAll(){renderDays();renderSession();$("weekTitle").textContent="Semaine "+selectedWeek;$("weekFocus").textContent=progress[selectedWeek-1][0];$("weekDesc").textContent=progress[selectedWeek-1][1];$("weekSelect").value=selectedWeek;
+let today=todayIndex(),tod=days[today];$("todayCard").innerHTML=`<div class="row"><div><b>${tod.name} · ${tod.type}</b><div class="muted">${tasksFor(today,selectedWeek).length} exercices prévus</div></div><button class="btn secondary" id="goToday">Voir</button></div>`;$("goToday").onclick=()=>{selectedDay=today;show("plan")};
+let n=Object.values(data.done).filter(Boolean).length;$("doneCount").textContent=n;$("homeWeight").textContent=(data.measures.length?data.measures[data.measures.length-1].weight:data.startWeight)+" kg";let cur=+(data.measures.length?data.measures[data.measures.length-1].weight:data.startWeight),diff=Math.max(0,cur-data.goalWeight);$("kgLeft").textContent=diff.toFixed(1)+" kg à perdre";let pct=Math.max(0,Math.min(100,(data.startWeight-cur)/(data.startWeight-data.goalWeight)*100));$("weightProgress").style.width=pct+"%";renderTracking()}
+function show(id){document.querySelectorAll(".page").forEach(p=>p.classList.toggle("active",p.id===id));document.querySelectorAll(".tabs button").forEach(b=>b.classList.toggle("active",b.dataset.page===id));if(id==="plan")renderAll();if(id==="tracking"){renderTracking();renderPhotos()}}
+document.querySelectorAll(".tabs button").forEach(b=>b.onclick=()=>show(b.dataset.page));
+for(let i=1;i<=12;i++){let o=document.createElement("option");o.value=i;o.textContent="Semaine "+i;$("weekSelect").append(o)}$("weekSelect").onchange=()=>{selectedWeek=+$("weekSelect").value;renderAll()};
+function renderTracking(){let ms=[...data.measures].sort((a,b)=>a.date.localeCompare(b.date));$("chart").innerHTML=ms.length?(()=>{let vals=ms.map(x=>x.weight),min=Math.min(...vals)-1,max=Math.max(...vals)+1;return ms.slice(-10).map(m=>`<div class="barwrap"><div class="bar" style="height:${Math.max(8,(m.weight-min)/(max-min)*110)}px"></div><small>${m.date.slice(5)}</small><small>${m.weight}</small></div>`).join("")})():'<div class="empty">Ajoute ta première mesure pour voir ton évolution.</div>';$("history").textContent=ms.length?`${ms.length} mesure(s) enregistrée(s).`:"";$("measureList").innerHTML=ms.length?ms.slice().reverse().map((m,i)=>`<div class="row" style="padding:8px 0;border-bottom:1px solid var(--line)"><div><b>${m.weight} kg</b><div class="muted">${m.date}${m.waist?` · Ventre ${m.waist} cm`:""}</div></div><button class="btn secondary" data-del="${ms.length-1-i}">Supprimer</button></div>`).join(""):'<div class="empty">Pas encore de mesure enregistrée.</div>';document.querySelectorAll("[data-del]").forEach(b=>b.onclick=()=>{let m=ms[+b.dataset.del];data.measures=data.measures.filter(x=>x!==m);save();renderAll()})}
+$("saveMeasure").onclick=()=>{let w=+$("weightInput").value,wa=$("waistInput").value?+$("waistInput").value:null,date=$("measureDate").value;if(!w||w<30||w>300||!date){alert("Renseigne un poids valide et une date.");return}data.measures.push({weight:w,waist:wa,date});data.measures.sort((a,b)=>a.date.localeCompare(b.date));save();$("weightInput").value="";$("waistInput").value="";renderAll();alert("Mesure enregistrée !")};
+$("measureDate").value=new Date().toISOString().slice(0,10);
+$("photoDate").value=new Date().toISOString().slice(0,10);
+$("takePhoto").onclick=()=>{$("photoInput").setAttribute("capture","environment");$("photoInput").click()};
+$("choosePhoto").onclick=()=>{$("photoInput").removeAttribute("capture");$("photoInput").click()};
+$("photoInput").onchange=async()=>{let file=$("photoInput").files&&$("photoInput").files[0];if(!file)return;if(!file.type.startsWith("image/")){alert("Choisis un fichier image.");return}try{await savePhoto(file,$("photoDate").value||new Date().toISOString().slice(0,10),$("photoNote").value.trim());$("photoNote").value="";$("photoInput").value="";await renderPhotos();alert("Photo enregistrée sur cet appareil.")}catch(e){alert("La photo n'a pas pu être enregistrée. Vérifie l'espace disponible sur ton iPhone.")}};
+renderPhotos();
+$("saveSettings").onclick=()=>{let s=+$("startWeight").value,g=+$("goalWeight").value;if(s<30||g<30||g>=s){alert("Vérifie les poids : l'objectif doit être inférieur au départ.");return}data.startWeight=s;data.goalWeight=g;save();renderAll();alert("Objectifs enregistrés.")};
+$("startWeight").value=data.startWeight;$("goalWeight").value=data.goalWeight;
+$("exportData").onclick=()=>{let blob=new Blob([JSON.stringify(data,null,2)],{type:"application/json"}),a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="mon-coach-85-donnees.json";a.click();URL.revokeObjectURL(a.href)};
+$("clearData").onclick=()=>{if(confirm("Effacer toutes les mesures, séances cochées et photos de progression ?")){localStorage.removeItem("mc85");photoDb().then(db=>new Promise((resolve,reject)=>{let tx=db.transaction("photos","readwrite");tx.objectStore("photos").clear();tx.oncomplete=resolve;tx.onerror=()=>reject(tx.error)})).finally(()=>location.reload())}};
+function drawTimer(){let m=Math.floor(remaining/60),s=remaining%60;$("timer").textContent=String(m).padStart(2,"0")+":"+String(s).padStart(2,"0")}
+$("startTimer").onclick=()=>{if(interval)return;if(remaining<=0)remaining=Math.max(1,+$("timerMinutes").value||20)*60;$("timerLabel").value="En cours";interval=setInterval(()=>{remaining--;drawTimer();if(remaining<=0){clearInterval(interval);interval=null;$("timerLabel").value="Terminé";if(navigator.vibrate)navigator.vibrate([300,150,300]);alert("Bravo, séance terminée !")}},1000)};
+$("pauseTimer").onclick=()=>{clearInterval(interval);interval=null;$("timerLabel").value="En pause"};
+$("resetTimer").onclick=()=>{clearInterval(interval);interval=null;remaining=Math.max(1,+$("timerMinutes").value||20)*60;$("timerLabel").value="Prêt à démarrer";drawTimer()};
+$("timerMinutes").onchange=()=>{clearInterval(interval);interval=null;remaining=Math.max(1,+$("timerMinutes").value||20)*60;$("timerLabel").value="Prêt à démarrer";drawTimer()};
+if("serviceWorker"in navigator&&location.protocol!=="file:")window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));
+renderAll();drawTimer();
+</script>
+</body></html>

@@ -1,0 +1,23 @@
+MON COACH 85 — application web installable
+
+Contenu :
+- index.html : application
+- manifest.webmanifest : configuration PWA
+- sw.js : cache hors-ligne
+- icon-192.png et icon-512.png : icônes
+
+Installation sur iPhone :
+1. Publier le contenu de ce dossier sur un hébergement HTTPS (par exemple GitHub Pages, Netlify ou un hébergement web).
+2. Ouvrir l'adresse HTTPS dans Safari sur l'iPhone.
+3. Appuyer sur Partager, puis « Sur l'écran d'accueil » et confirmer.
+4. Lancer Mon Coach 85 depuis l'icône.
+
+Les données sont enregistrées localement dans le navigateur (localStorage). Elles restent sur cet appareil et peuvent être exportées depuis Réglages. Pour conserver les données, ne pas effacer les données du site/navigateur.
+
+
+MISE A JOUR - VIDEOS ET EXPLICATIONS
+Chaque exercice du planning possède maintenant une explication en français (bouton « Comment faire ? ») et un bouton « Voir la vidéo » qui ouvre une recherche YouTube ciblée sur une démonstration en français. Une connexion Internet est nécessaire pour les vidéos. Les mesures et séances cochées restent stockées localement dans le navigateur de l’iPhone ; elles ne sont pas incluses dans ce ZIP.
+
+
+MISE A JOUR - PHOTOS D'EVOLUTION
+Dans l'onglet « Suivi », l'utilisateur peut prendre une photo avec l'appareil photo de l'iPhone ou choisir une photo existante, ajouter une date et un commentaire, puis consulter ou supprimer ses photos. Les photos sont stockées localement dans IndexedDB sur l'appareil et ne sont pas envoyées au serveur. Elles ne sont pas incluses dans l'export JSON des mesures. Pour éviter de perdre les photos, ne pas effacer les données du navigateur et conserver une sauvegarde séparée des photos si nécessaire.
